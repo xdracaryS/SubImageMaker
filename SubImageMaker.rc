@@ -1,0 +1,2 @@
+// Uygulama ikonu (main.cpp: MAKEINTRESOURCEW(1))
+1 ICON "res/SubImageMaker.ico"
